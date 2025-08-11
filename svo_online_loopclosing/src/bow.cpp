@@ -122,8 +122,8 @@ OrbVocabulary createVoc(const std::vector<std::vector<cv::Mat> >& features,
 
 OrbVocabulary loadVoc(const std::string& path_to_vocabulary)
 {
-  OrbVocabulary voc(path_to_vocabulary);
-  return voc;
+  // OrbVocabulary voc(path_to_vocabulary);
+  return OrbVocabulary{};
 }
 
 void createBOW(const std::vector<cv::Mat>& feature, const OrbVocabulary& voc,

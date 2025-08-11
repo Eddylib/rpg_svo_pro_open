@@ -77,6 +77,7 @@ void LoopClosing::runPROnLatestKeyframe(const size_t n_ignored_latest,
                                         const bool run_lc_on_this_frame,
                                         const double score_expected)
 {
+  return;
   const KeyFramePtr& cur_kf = kf_list_.back();
   const size_t cur_idx = kf_list_.size() - 1;
   lc_frame_count_++;
@@ -650,6 +651,7 @@ void LoopClosing::extractAndConvert(
 
 void LoopClosing::updateKeyframe(const svo::FramePtr& frame)
 {
+  return;
   if (kf_list_.size() == 0)
   {
     return;
@@ -864,6 +866,7 @@ void LoopClosing::updateMapPointsUsingDepth(
 
 void LoopClosing::updateKeyframePoses(const BundleIdToTwb& pose_map)
 {
+  return;
   size_t update_cnt = 0;
   for (const KeyFramePtr& kf : kf_list_)
   {

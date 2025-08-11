@@ -70,11 +70,12 @@ init_min_features: 60
 init_min_disparity: 30
 
 # Feature Detection
-grid_size: 25 # Larger for larger images, for every cell you have max one feature.
-n_pyr_levels: 3 # Increase for larger images (image align max minus one)
-detector_threshold_primary: 10 # Fast detector threshold
+grid_size: 5 # Larger for larger images, for every cell you have max one feature.
+n_pyr_levels: 4 # Increase for larger images (image align max minus one)
+detector_threshold_primary: 1 # Fast detector threshold
 detector_threshold_secondary: 200 # Edgelet detector threshold
 detector_threshold_shitomasi: 50 # Map Point detector threshold
+use_edgelets: false
 
 # Image Alignment
 img_align_max_level: 4 # Increase this level by one if the image is double the width and height (752x480).
@@ -83,7 +84,7 @@ img_align_min_level: 2
 # Reprojection
 use_async_reprojectors: False # For stereo, change it to True for multithreading.
 reprojector_max_n_kfs: 5 # Local map size. Larger is computationally more intensive. More reduces drift.
-scan_epi_unit_sphere: False # for wide angle lens, set it to True.
+scan_epi_unit_sphere: True # for wide angle lens, set it to True.
 reproject_unconverged_seeds: True
 max_unconverged_seeds_ratio: 0.2
 
